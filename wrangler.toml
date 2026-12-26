@@ -1,0 +1,8 @@
+name = "skillbridge-ai"
+compatibility_date = "2026-12-01"
+
+# Cloudflare Workers static assets (SPA fallback). For Pages instead:
+#   npx wrangler pages deploy dist --project-name skillbridge-ai
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"

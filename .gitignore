@@ -1,0 +1,29 @@
+# Dependencies / tooling
+node_modules/
+.wrangler/
+.vercel/
+dist-ssr/
+
+# Secrets — never commit real values (see .env.example for names only)
+.env
+.env.*
+!.env.example
+
+# Archives / local artifacts
+*.zip
+skillbridge-ai.zip
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
